@@ -382,7 +382,7 @@ The C# version is kept at the tag [`csharp-final`](https://github.com/GodrezJr2/
 
 ## Credits
 
-- Built by [@GodrezJr2](https://github.com/GodrezJr2) with Claude Code as an AI pair programmer.
+- Built by @DXGatik with Claude Code as an AI pair programmer.
 - macOS and the Dock are trademarks of Apple Inc. MacDock is an independent project, not affiliated with or endorsed by Apple.
 
 ## Privacy
@@ -398,16 +398,6 @@ MacDock has no telemetry and no account. It only goes online for these, each of 
 
 The AI usage meter, battery, Wi-Fi and every other reading stay on your machine.
 
-## Code signing policy
-
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-
-- Committers and reviewers: [GodrezJr2](https://github.com/GodrezJr2)
-- Approvers: [GodrezJr2](https://github.com/GodrezJr2)
-
-Every release is built by GitHub Actions from its tag and each signing request is approved by hand. Changes
-from outside contributors are reviewed before they are merged. See [Privacy](#privacy) for what MacDock sends
-over the network.
 
 ## License
 
